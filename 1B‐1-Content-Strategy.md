@@ -35,6 +35,7 @@ Kiara needs a way to know about a variety of plants so that she can complete her
 2. Footer
 * Logo
 * Quick links
+* Social links
 * Opening hours
 * Contact information
 ### Home page
