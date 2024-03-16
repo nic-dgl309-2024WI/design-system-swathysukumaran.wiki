@@ -34,25 +34,34 @@ Kiara needs a way to know about a variety of plants so that she can complete her
 * Search
 2. Footer
 * Logo
-* Nav menu
+* Quick links
 * Opening hours
 * Contact information
 ### Home page
 1.  Hero section with the cover image and welcome message. Include a button with the main CTA.
-2.  Products section 
-3.  Connect with us section
-4.  What our customers say
-### Products
+2. Product category section 
+3. The About Us section
+4.  New Arrivals and special offers section ( Gift certificate information, and other important notices)
+5.  What our customers say
+6.  Resources section
+7.  Contact Us section
+### Products Category Page
 1. Banner Section
 2. Product Categories Section
-### Products Category page
+#### Products page
 1. Product filter
 2. Product Listing
-### Product Page
+#### Product Page
 1. Product Details section
 2. Similar products 
+### Blogs Page
+1. Heading
+2. Blogs Listing
+### FAQ Page
+1. Heading
+2. FAQ Section
 ### About us
-1. Banner
+1. Heading
 2.  History
 3. Mission
 ### Contact 
