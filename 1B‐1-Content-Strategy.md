@@ -48,10 +48,10 @@ Kiara needs a way to know about a variety of plants so that she can complete her
 ### Products Category Page
 1. Banner Section
 2. Product Categories Section
-#### Products page
+### Products page
 1. Product filter
 2. Product Listing
-#### Product Page
+### Product Page
 1. Product Details section
 2. Similar products 
 ### Blogs Page
