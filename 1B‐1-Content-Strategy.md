@@ -64,7 +64,7 @@ Kiara needs a way to know about a variety of plants so that she can complete her
 1. Heading
 2.  History
 3. Mission
-### Contact 
+### Contact Us
 1.  Heading
 2.  Map marked with location
 3.  Contact information
