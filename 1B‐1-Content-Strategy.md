@@ -42,7 +42,7 @@ Kiara needs a way to know about a variety of plants so that she can complete her
 1.  Hero section with the cover image and welcome message. Include a button with the main CTA.
 2. Product category section 
 3. The About Us section
-4.  New Arrivals and special offers section ( Gift certificate information, and other important notices)
+4.  New Arrivals and special offers section ( Gift certificate information, and other important notices, Social media)
 5.  What our customers say
 6.  Resources section
 7.  Contact Us section
