@@ -1,0 +1,11 @@
+# Report and project revisions
+## Tasks
+* 3A Assignment: Spacing and Layout
+* 3B Assignment: Wireframes
+* Module 3 Presentation
+## Feedback
+For assignments 3A and 3B, I received feedback regarding some styling issues. On the About Me page, the lists should be in the container and distributed equally on the container. The line height of the heading was not enough. On the side nav, the left padding was missing. On the colors page, the table's styling did not match the rest of the page, some spellings were not Canadian, some colours not from the palette were used and contents were not centered in mobile view. The typography page and containers page table were not styled similarly to the colors page. I received feedback for the wireframe too. The categories were shown in a slider, which was not a good practice. Some design elements did not match the overall design. Images did not have any explanation, which restricted the understanding. Some text was missing for CTA's and buttons. In the Nav menu, the order of the elements placed was not appropriate and Testimonials were not needed in the Nav menu. The major problem was that I had represented elements pictorially, without a text explanation. I had missed some information like social media community links.
+## Revisions
+I made the styling similar on all the pages. The styling of tables is also similar throughout the pages. Missing spaces were added, and corrected spelling, and the styling of About Me page's lists. In the wireframe, categories are now shown in a grid instead of a slider. All the pictures now have text descriptions. Added information about social media in the announcement carousel as well as in the footer. All the design elements now have a matching style. I also have added text descriptions for the elements. Unnecessary nav items are removed from the Nav menu and ordered according to importance.
+## Reflection
+From this module, I learned that the design should be consistent throughout the website. Another learning was the importance of spacing and how it affects the users understanding. But keeping the design consistency was surely the major thing I learned.
