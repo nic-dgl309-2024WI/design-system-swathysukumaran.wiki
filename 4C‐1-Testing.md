@@ -22,3 +22,15 @@ The mentioned link was checked manually and it is working.
 * CSS Validation - After
 ![image](https://github.com/nic-dgl309-2024WI/design-system-swathysukumaran/assets/1422108/58cb30aa-beac-4c02-a322-b23b99a0cb5b)
 ## Performance testing 
+* Desktop
+![image](https://github.com/nic-dgl309-2024WI/design-system-swathysukumaran/assets/1422108/a454b730-18f5-4e98-9201-4f979ce179fe)
+* Mobile
+![image](https://github.com/nic-dgl309-2024WI/design-system-swathysukumaran/assets/1422108/8782a3e5-c22f-4e67-bb3d-1cccf6feb474)
+## Accessibility testing
+* Before
+![image](https://github.com/nic-dgl309-2024WI/design-system-swathysukumaran/assets/1422108/b0482d81-e9fb-4156-afc4-86368bd3fbcd)
+* After
+![image](https://github.com/nic-dgl309-2024WI/design-system-swathysukumaran/assets/1422108/be4cf30a-fe88-4caa-ae29-d45786674f57)
+* Changes made
+> To remove empty links error, added text to the link and set it as visibly hidden.
+> Fixed the contrast issues of slider controls.
