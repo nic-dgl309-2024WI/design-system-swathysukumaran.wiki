@@ -33,4 +33,5 @@ The mentioned link was checked manually and it is working.
 ![image](https://github.com/nic-dgl309-2024WI/design-system-swathysukumaran/assets/1422108/be4cf30a-fe88-4caa-ae29-d45786674f57)
 * Changes made
 > To remove empty links error, added text to the link and set it as visibly hidden.
+
 > Fixed the contrast issues of slider controls.
